@@ -12,6 +12,7 @@ npx skills add basseko/skills
 
 | Skill | Description |
 |-------|-------------|
+| [hubspot-api](./hubspot-api/) | HubSpot API reference — CRM objects, associations, properties, pipelines, search, marketing emails, forms, webhooks, SDKs |
 | [tla-plus](./tla-plus/) | TLA+ formal specification language — syntax, PlusCal, TLC model checking, temporal logic, common patterns |
 
 ## License
